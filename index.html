@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Oftenheld</title>
 <meta name="description" content="Make a small ceremony of it. Everyday things you’ll look forward to using.">
-<meta name="theme-color" content="#17392e">
+<meta name="theme-color" content="#1f4c3c">
 <link rel="canonical" href="https://oftenheld.com/">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.png">
@@ -21,6 +21,9 @@
 html{background:#17392e;color:#d9b566;-webkit-text-size-adjust:100%}
 body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:64px;
   padding:clamp(32px,7vw,96px) clamp(24px,8vw,120px);font:400 clamp(18px,1.1vw + 13px,24px)/1.5 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+body{position:relative;isolation:isolate;background:radial-gradient(130% 120% at 12% 0%,#225241 0%,#17392e 52%,#102b22 100%)}
+/* fine grain, so the slow color change never shows as stripes */
+body::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.05;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 1 0 0 0 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
 h1{line-height:0}
 .logo{width:clamp(180px,20vw,264px);height:auto;overflow:visible;fill:currentColor}
 .text p{max-width:25em}
